@@ -1,0 +1,52 @@
+# ==========================================
+# Secrets, Credentials & Local Overrides
+# ==========================================
+.env
+.env.*
+!.env.example
+**/application-local.yml
+**/application-local.yaml
+**/application-local.properties
+**/application-secrets.*
+*.pem
+*.key
+*.jks
+*.p12
+*.crt
+
+# ==========================================
+# Java / Maven / Spring Boot
+# ==========================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# ==========================================
+# Node.js / React / Vite (Frontend)
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# ==========================================
+# Load Testing & Observability Artifacts
+# ==========================================
+*.jtl
+load-testing/results/
+observability/data/
+
+# ==========================================
+# IDEs & OS Files
+# ==========================================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
